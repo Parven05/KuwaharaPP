@@ -28,9 +28,9 @@ mean = sum(color) / N
 variance = abs(sum(color²) / N - mean²)
 ```
 
-It then adds the three color variances to create one region score. The region with the smallest score supplies its mean color as the output pixel.
+It then adds the three color variances to create a single region score. The region with the lowest score provides its mean color as the output pixel.
 
-This approach preserves many edges because a region across a strong color boundary usually has a higher variance than a region confined to one surface.
+This approach preserves many edges because regions across strong color boundaries typically have higher variance than regions confined to one surface.
 
 ## Filter radius and performance
 

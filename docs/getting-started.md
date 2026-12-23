@@ -6,7 +6,7 @@
 
 - Unity Hub and Unity Editor 6000.2.12f1, matching [ProjectVersion.txt](../ProjectSettings/ProjectVersion.txt).
 - Git and network access for restoring Unity packages.
-- The appropriate Unity build support module if exporting a standalone or web build.
+- Use the right Unity build support module when you export a standalone or web build.
 
 Package versions are recorded in [manifest.json](../Packages/manifest.json) and the package lock file. Use the Built-in Render Pipeline included in the project settings.
 

@@ -22,6 +22,6 @@ KuwaharaPP uses a camera image effect in Unity's Built-in Render Pipeline. The s
 4. The image effect sets the material's radius and calls Graphics.Blit.
 5. The filter's fragment shader evaluates four neighboring regions and returns the mean color of the region with the lowest color variance.
 
-When no material is assigned, the effect copies the original image to the destination. The camera movement script provides a repeating demonstration of the filter across the scene.
+If no material is assigned, the effect copies the original image to the destination. The camera movement script shows the filter repeatedly across the scene.
 
 See [Kuwahara filter](kuwahara-filter.md) for its mathematical implementation and performance.
