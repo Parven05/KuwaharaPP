@@ -1,18 +1,45 @@
 # KuwaharaPP
-Kuwahara Post Process Filter made in Built-in Render Pipeline Unity.
 
-This uses a basic Kuwahara filter algorithm as a post-processing effect. You can control the level of detail by adjusting the filter’s intensity (the kernel size, also called the radius) through a slider.
+[![AI-DECLARATION: assist](https://img.shields.io/badge/䷼%20AI--DECLARATION-assist-fef9c3?labelColor=fef9c3)](https://ai-declaration.md)
+[![Maintenance: inactive](https://img.shields.io/badge/maintenance-inactive-orange)](#project-status)
 
-![KuwaharaPP](https://github.com/user-attachments/assets/0cf0fe82-8f27-4e69-b433-668ff8a985ce)
+A Kuwahara post-processing filter made in Unity using the Built-in Render Pipeline. It smooths image regions while preserving edges to produce a painterly effect.
 
+![Kuwahara filter preview](https://github.com/user-attachments/assets/0cf0fe82-8f27-4e69-b433-668ff8a985ce)
 
-## Explanation
-<img width="8591" height="4378" alt="KuwaharaPP Explanation" src="https://github.com/user-attachments/assets/82a5a60e-d143-45fe-a70e-d4aeaff06dde" />
-Explanation of the Basic Kuwahara algorithm with GLSL Shader code
+## Features
 
-## References
-[Kuwahara Filter - Wikipedia](https://en.wikipedia.org/wiki/Kuwahara_filter)
+- Four-region Kuwahara filtering
+- Real-time post-processing shader
+- Adjustable integer filter radius through a UI slider
+- Animated subway demonstration scene
 
-[This is the Kuwahara Filter by Acerola](https://youtu.be/LDhN-JK3U9g?si=iRA5ZvlZsjrGa_rb)
+## Getting started
 
-[Edge and Corner Preserving Smoothing for Artistic Imaging](https://www.researchgate.net/publication/221226072_Edge_and_corner_preserving_smoothing_for_artistic_imaging)
+Requires Unity 6000.2.12f1.
+
+1. Clone this repository and open its root folder in Unity Hub.
+2. Let Unity restore the project packages and open [Subway_train.unity](Assets/Scenes/Subway_train.unity).
+3. Enter Play mode.
+
+Follow the [setup guide](docs/getting-started.md) for detailed instructions.
+
+## Documentation
+
+| Guide | Description |
+| --- | --- |
+| [Getting started](docs/getting-started.md) | Unity setup, demo scene and filter controls |
+| [Architecture](docs/architecture.md) | Camera, UI, material and shader integration |
+| [Kuwahara filter](docs/kuwahara-filter.md) | Algorithm, sampling, performance and limitations |
+
+## Project status
+
+Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
+
+## AI declaration
+
+The project was developed without AI assistance. AI was used only for documentation. See the [AI declaration](AI-DECLARATION.md) for details.
+
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE).
