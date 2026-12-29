@@ -8,4 +8,4 @@ Open [Subway_train.unity](Assets/Scenes/Subway_train.unity) in Unity 6000.2.12f1
 
 I wrote the original code by hand without AI. [AI use](AI-DECLARATION.md) was limited to documentation.
 
-Archived · [GPL-3.0](LICENSE)
+<sub>Archived · [GPL-3.0](LICENSE)</sub>
