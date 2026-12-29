@@ -27,11 +27,3 @@ To export a build, open **File > Build Profiles**, select the required standalon
 ## First run
 
 The camera moves through a subway scene while a slider changes the Kuwahara filter radius. The slider spans 0–10 and initially uses zero. A smaller radius retains fine detail, while a larger radius smooths broader regions. The effect also works in edit mode when the camera component is enabled.
-
-## Troubleshooting
-
-| Problem | Check |
-| --- | --- |
-| Editor version mismatch | Use the recorded version to avoid unnecessary asset and package migrations. |
-| Missing package or scripts | Allow the Package Manager to restore dependencies and inspect the Console. |
-| Blank scene or missing UI | Open the configured scene, enter Play mode and check component references in the Inspector. |
