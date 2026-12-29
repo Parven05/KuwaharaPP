@@ -35,5 +35,3 @@ The camera moves through a subway scene while a slider changes the Kuwahara filt
 | Editor version mismatch | Use the recorded version to avoid unnecessary asset and package migrations. |
 | Missing package or scripts | Allow the Package Manager to restore dependencies and inspect the Console. |
 | Blank scene or missing UI | Open the configured scene, enter Play mode and check component references in the Inspector. |
-
-Continue with the [architecture guide](architecture.md).
